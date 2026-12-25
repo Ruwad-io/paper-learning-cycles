@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/learning-cycles. This repository is kept as a read-only archive.
+
 # Two players need not take turns: certified cycles of learning in games
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
